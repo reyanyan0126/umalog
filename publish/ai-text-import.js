@@ -6,8 +6,8 @@ const amount=(s,label)=>{check(s!==null&&/^[\d,]+(?:円)?$/.test(s),label+'は�
 const optional=(s,key,max=200)=>{const v=value(s,key)||'';check(v.length<=max,key+'が長すぎます。');return v;};
 export function parseAiImport(raw){
  check(typeof raw==='string'&&raw.length<=MAX_IMPORT_TEXT,'取込データは100万文字以内にしてください。');
- const s=normalize(raw).trim();check(s.startsWith('【うまログ登録データ】')&&s.endsWith('【登録データ終了】'),'うまログ登録データの開始・終了マークがありません。');
- check((s.match(/【うまログ登録データ】/g)||[]).length===1,'複数レースは一括解析してください。');
+ const s=normalize(raw).trim();check(/^【(?:UMTR|うまログ)登録データ】/.test(s)&&s.endsWith('【登録データ終了】'),'UMTR登録データの開始・終了マークがありません。');
+ check((s.match(/【(?:UMTR|うまログ)登録データ】/g)||[]).length===1,'複数レースは一括解析してください。');
  const section=name=>{const marker='【'+name+'】',a=s.indexOf(marker);if(a<0)return '';check(s.indexOf(marker,a+1)<0,name+'が重複しています。');const b=s.indexOf('【',a+marker.length);return s.slice(a+marker.length,b<0?s.length:b).trim();};
  const header=s.slice(0,s.indexOf('【購入情報】')),date=value(header,'開催日'),venue=value(header,'競馬場'),number=Number((value(header,'レース番号')||'').replace(/R$/i,'')),type=value(header,'券種');
  check(validDate(date),'開催日をYYYY-MM-DD形式で確認して修正してください。');check(VENUES.includes(venue),'競馬場が不明です。正式な競馬場名を指定してください。');check(Number.isInteger(number)&&number>=1&&number<=12,'レース番号は1R〜12Rで指定してください。');check(TYPES.includes(type),'券種が不正です。正式名称を指定してください。');
@@ -39,8 +39,8 @@ export function parseAiImport(raw){
 }
 export function parseAiBatch(raw){
  check(typeof raw==='string'&&raw.length<=MAX_IMPORT_TEXT,'取込データは100万文字以内にしてください。');
- const blocks=raw.match(/【うまログ登録データ】[\s\S]*?【登録データ終了】/g)||[];
- check(blocks.length>0&&blocks.length<=100,'登録データは1〜100ブロックで指定してください。');check(!raw.replace(/【うまログ登録データ】[\s\S]*?【登録データ終了】/g,'').trim(),'登録データの外側に読めない文字があります。');return blocks.map(parseAiImport);
+ const blocks=raw.match(/【(?:UMTR|うまログ)登録データ】[\s\S]*?【登録データ終了】/g)||[];
+ check(blocks.length>0&&blocks.length<=100,'登録データは1〜100ブロックで指定してください。');check(!raw.replace(/【(?:UMTR|うまログ)登録データ】[\s\S]*?【登録データ終了】/g,'').trim(),'登録データの外側に読めない文字があります。');return blocks.map(parseAiImport);
 }
 export function decodeImportLink(hash){check(hash.length<=MAX_LINK_LENGTH,'共有リンクが長すぎます。データを分割するかファイルから取り込んでください。');const m=hash.match(/^#ai-import\?text=(.*)$/s);check(m,'共有リンクの形式が不正です。');try{return decodeURIComponent(m[1]);}catch{throw Error('共有リンクの文字コードが不正です。リンクを作り直してください。');}}
 export function createImportLink(raw,base='https://reyanyan0126.github.io/umalog/'){parseAiBatch(raw);const hash='#ai-import?text='+encodeURIComponent(raw);check(hash.length<=MAX_LINK_LENGTH,'共有リンクが長すぎます。購入データを分割してください。');return base.split('#')[0]+hash;}

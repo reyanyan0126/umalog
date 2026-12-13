@@ -1,0 +1,14 @@
+{
+  "name": "UMTR（うまトレ）",
+  "short_name": "UMTR",
+  "reading": "うまトレ",
+  "description": "競馬の収支・成績・重賞情報を記録するアプリ",
+  "tagline": "競馬の軌跡を、未来へ。",
+  "colors": {
+    "deep": "#192F25",
+    "main": "#285A46",
+    "gold": "#E6B84A",
+    "white": "#FFFFFF",
+    "ivory": "#F7F5EF"
+  }
+}

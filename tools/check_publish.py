@@ -10,3 +10,12 @@ for p in (root/'assets').iterdir():
         assert p.read_bytes()==(root/'publish'/p.name).read_bytes(),p.name
         count+=1
 print(f'PASS: all {count} source/publish files match (asset paths normalized)')
+
+from io import BytesIO
+from build_scripting_widget import build
+archive = BytesIO()
+build(archive)
+for directory in (root/'widget', root/'publish/widget'):
+    assert (directory/'UMTR.js').read_bytes() == (directory/'Umalog.js').read_bytes()
+    for name in ('UMTR-Month.zip', 'Umalog-Month.zip'):
+        assert (directory/name).read_bytes() == archive.getvalue(), directory/name

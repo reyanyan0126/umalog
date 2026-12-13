@@ -1,0 +1,340 @@
+ファイル	行またはパス	表記	分類	変更	用途・維持理由	表示先	該当箇所
+.github/workflows/cash-first-acceptance.yml	79	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"e add ""$RUNNER_TEMP/umalog-v280"" c41a979a2013925"
+.github/workflows/cash-first-acceptance.yml	80	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"E_DIR=""$RUNNER_TEMP/umalog-v280"" OUTPUT_DIR=""$RU"
+.github/workflows/cash-first-acceptance.yml	80	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"T_DIR=""$RUNNER_TEMP/umalog-comparison"" node test"
+.github/workflows/cash-first-acceptance.yml	86	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	 ${{ runner.temp }}/umalog-comparison
+.github/workflows/native-widget.yml	27	Umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	xcodebuild -project Umalog.xcodeproj -scheme Uma
+.github/workflows/native-widget.yml	27	Umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"g.xcodeproj -scheme Umalog -destination ""id=$dev"
+.github/workflows/native-widget.yml	28	Umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"bug-iphonesimulator/Umalog.app"""
+.github/workflows/native-widget.yml	31	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"launch ""$device"" jp.umalog.racing"
+.github/workflows/native-widget.yml	35	Umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	ebuild -project ios/Umalog.xcodeproj -scheme Uma
+.github/workflows/native-widget.yml	35	Umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	g.xcodeproj -scheme Umalog -configuration Releas
+.github/workflows/native-widget.yml	40	umalog	C	維持	既存動作を検証するテスト・CIの識別子	URL・開発者向け	"          cp assets/umalog-app-icon-512.png ""$ki"
+.github/workflows/umalog-quality.yml	path	umalog	C	維持	既存動作を検証するテスト・CIの識別子	URL・開発者向け	.github/workflows/umalog-quality.yml
+.github/workflows/umalog-quality.yml	15	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	 '.github/workflows/umalog-quality.yml'
+.github/workflows/verified-pages-release.yml	82	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"e add ""$RUNNER_TEMP/umalog-v459"" c24b1836c8fa1c0"
+.github/workflows/verified-pages-release.yml	83	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"E_DIR=""$RUNNER_TEMP/umalog-v459"" OUTPUT_DIR=""$RU"
+.github/workflows/verified-pages-release.yml	83	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"T_DIR=""$RUNNER_TEMP/umalog-performance"" node tes"
+.github/workflows/verified-pages-release.yml	88	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	 ${{ runner.temp }}/umalog-performance
+.github/workflows/verified-pages-release.yml	93	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"e add ""$RUNNER_TEMP/umalog-v280"" c41a979a2013925"
+.github/workflows/verified-pages-release.yml	94	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"E_DIR=""$RUNNER_TEMP/umalog-v280"" OUTPUT_DIR=""$RU"
+.github/workflows/verified-pages-release.yml	94	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"T_DIR=""$RUNNER_TEMP/umalog-comparison"" node test"
+.github/workflows/verify-v101.yml	100	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	tp://127.0.0.1:8000/umalog/ node tests/browser.c
+.github/workflows/verify-v101.yml	100	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	tp://127.0.0.1:8000/umalog/ node tests/browser.c
+.github/workflows/verify-v101.yml	100	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	102	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	tp://127.0.0.1:8000/umalog/publish/ node tests/b
+.github/workflows/verify-v101.yml	102	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	tp://127.0.0.1:8000/umalog/publish/ node tests/b
+.github/workflows/verify-v101.yml	102	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	113	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	115	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	117	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	119	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	121	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	123	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	125	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	127	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	129	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	131	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	133	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	135	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	137	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	139	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	141	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	143	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	145	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	147	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	149	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	151	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	153	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	155	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	157	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	159	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	161	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	163	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	165	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	167	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	169	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	171	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	173	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	175	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	177	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	179	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	181	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	183	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	185	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	187	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	189	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	191	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	193	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	195	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	197	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	199	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	201	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	203	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	205	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	207	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	209	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	211	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	213	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	215	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	217	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	219	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	221	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	223	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	225	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	227	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	229	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	231	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	233	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	235	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	237	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	239	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	241	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	243	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	245	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	247	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	249	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	251	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	253	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	255	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	257	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	259	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"s"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	261	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"e"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	263	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"e"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	265	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"e"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	267	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"h"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	269	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"e"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	271	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"h"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	273	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"e"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	275	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"h"" >> ""$RUNNER_TEMP/umalog-failed-tests""; }"
+.github/workflows/verify-v101.yml	279	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	" [ -s ""$RUNNER_TEMP/umalog-failed-tests"" ]; then"
+.github/workflows/verify-v101.yml	281	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	"  cat ""$RUNNER_TEMP/umalog-failed-tests"""
+AI-IMPORT.md	10	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/AI-IMPORT.md の形式に従い、画
+AI-IMPORT.md	16	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/#ai-import?text=` に、下
+CALENDAR-GROWTH-V1.1.md	1	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/38918959
+CALENDAR-GROWTH-V1.1.md	45	umalog	D	維持	改称説明・過去の開発履歴	文書	"トップレベル：format=""umalog-calendar"", version=1,"
+CHATGPT-ONE-TAP-IMPORT.md	11	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/AI-IMPORT.md を読み、必須フィ
+CHATGPT-ONE-TAP-IMPORT.md	15	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/#ai-import?text= の末尾に
+DATA-PROTECTION.md	5	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	文書	- `umalog` IndexedDB, schema ve
+DEV11-PROGRESS.md	8	うまログ	D	維持	改称説明・過去の開発履歴	文書	うまログ is a **post-race** re
+DEV4-CALENDAR.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ dev.4：収支カレンダー（開発ブランチの
+DEV4-CALENDAR.md	36	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/38982514
+DEV4-CALENDAR.md	38	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/38982742
+DEV9-PROGRESS.md	26	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/39030953
+DEV9-PROGRESS.md	26	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/pull/10 . All automat
+GUIDE.md	1	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/ 。下記の公開手順は新規設置する場合の参考
+GUIDE.md	11	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	文書	1. 納品された `umalog-mvp-v1.0.0.zip` を「ファイ
+GUIDE.md	13	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	文書	3. `umalog` → `publish` を開きます。**
+GUIDE.md	20	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	文書	しいリポジトリを作ります。名前の例は `umalog`。無料でGitHub Pagesを使う想定
+GUIDE.md	25	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	s://ユーザー名.github.io/umalog/`。
+PROGRESS.md	3	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/38918959
+PROGRESS.md	113	umalog	D	維持	改称説明・過去の開発履歴	文書	VERSION=1、IndexedDB umalog / state / main、DBバージョ
+PROGRESS.md	121	umalog	D	維持	改称説明・過去の開発履歴	文書	33、430/360px、ローカル `/umalog-upgrade/` と `/umalog-
+PROGRESS.md	121	umalog	D	維持	改称説明・過去の開発履歴	文書	malog-upgrade/` と `/umalog-upgrade/publish/`）。
+PROGRESS.md	124	umalog	D	維持	改称説明・過去の開発履歴	文書	tp://127.0.0.1:8000/umalog-upgrade/ node tests/b
+QA-CALENDAR-GROWTH.md	1	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/38918959
+QA-CALENDAR-GROWTH.md	60	umalog	D	維持	改称説明・過去の開発履歴	文書	tp://127.0.0.1:8000/umalog/publish/ node tests/b
+QA-V1.0.1.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ v1.0.1-rc.1 — STEP 2
+QA-V1.0.1.md	5	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/38715528
+QA-V1.0.1.md	28	umalog	D	維持	改称説明・過去の開発履歴	文書	ION=1` と IndexedDB `umalog/state/main` は据え置き。
+QA-V1.1.0.md	1	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/38880370
+README.md	3	うまログ（仮）	D	維持	改称説明・過去の開発履歴	文書	記録するアプリです。v5.0.0で旧称「うまログ（仮）」から名称を変更しました。
+README.md	11	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/) · [Scriptable版の導入](
+README.md	59	うまログ	D	維持	改称説明・過去の開発履歴	文書	性を維持。**JRAへの実投票ではなく、うまログ上の記録修正です**。iPhone実機受入は
+README.md	91	うまログ	D	維持	改称説明・過去の開発履歴	文書	象：v1.2.0-dev.11** — うまログを「結果が出てから記録する日々の収支帳簿」に
+README.md	99	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/38918959
+README.md	103	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/38880370
+README.md	105	umalog	D	維持	改称説明・過去の開発履歴	文書	anyan0126.github.io/umalog/ ｜ **現行版:** v1.0.2。初版
+README.md	107	うまログ（仮）	D	維持	改称説明・過去の開発履歴	文書	# うまログ（仮） — 開発履歴（初期版 v1.0.2）
+README.md	123	umalog	D	維持	改称説明・過去の開発履歴	文書	anyan0126.github.io/umalog/ を開きます。新規設置のみ `GUIDE.
+README.md	166	umalog	D	維持	改称説明・過去の開発履歴	文書	IndexedDBデータベース名は`umalog`、DBバージョンは1です。`state`ス
+README.md	220	うまログ	D	維持	改称説明・過去の開発履歴	文書	本版は同一オリジンに1つのうまログを設置する想定です。同じホストの複数サブパス
+RELEASE_CHECKLIST.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ v2.2.0 リリース受け入れチェック
+RELEASE_CHECKLIST.md	17	umalog	D	維持	改称説明・過去の開発履歴	文書	anyan0126.github.io/umalog/ を開く。ホーム画面に追加している場合は、
+TEST-RESULTS.md	6	うまログ（仮）	D	維持	改称説明・過去の開発履歴	文書	対象：うまログ（仮）MVP 1.0.0
+TEST-RESULTS.md	19	umalog	D	維持	改称説明・過去の開発履歴	文書	TP localhostのサブパス `/umalog/` および `/umalog/publis
+TEST-RESULTS.md	19	umalog	D	維持	改称説明・過去の開発履歴	文書	パス `/umalog/` および `/umalog/publish/`
+V12-DEV2-PROGRESS.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ v1.2.0-dev.2 開発記録
+V12-DEV2-PROGRESS.md	34	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/39007822
+V12-DEV3-LEDGER.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ v1.2.0-dev.3：コンパクトカレン
+V12-DEV3-LEDGER.md	18	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/39010159
+V12-DEV4-COMPACT-LEDGER.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ v1.2.0-dev.4：帳簿の省スペース
+V12-DEV4-COMPACT-LEDGER.md	27	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/39011484
+V12-DEV5-HOME-DOCK.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ v1.2.0-dev.5 — ミニマルなホ
+V12-DEV5-HOME-DOCK.md	21	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/39018475
+V12-DEV6-JRA-ENTRY.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ v1.2.0-dev.6：買い目をタップ選
+V12-DEV6-JRA-ENTRY.md	24	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/39020903
+V12-DEV7-BET-PATTERNS.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ v1.2.0-dev.7 — 流し・フォー
+V12-DEV7-BET-PATTERNS.md	23	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/39022828
+V12-DEV8-METHOD-BATCH.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ v1.2.0-dev.8 — 買い方別分析
+V12-DEV8-METHOD-BATCH.md	18	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/39028817
+V12-DEV8-METHOD-BATCH.md	24	うまログ	D	維持	改称説明・過去の開発履歴	文書	ユーザーから今後のうまログ開発は、CI成功後の公開まで一括で進める事前
+V12-PROGRESS.md	48	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog/actions/runs/39006287
+V200-RELEASE.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ v2.0.0 — PWA mileston
+V210-RELEASE.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ v2.1.0
+WORK-HANDOFF-GRADED-2026-2027.md	4	umalog	D	維持	改称説明・過去の開発履歴	文書	ub.com/reyanyan0126/umalog
+ai-text-import.js	9	うまログ	C	維持	旧形式の取込・旧入力のテスト	入力仕様	();check(/^【(?:UMTR|うまログ)登録データ】/.test(s)&&s.en
+ai-text-import.js	10	うまログ	C	維持	旧形式の取込・旧入力のテスト	入力仕様	((s.match(/【(?:UMTR|うまログ)登録データ】/g)||[]).length
+ai-text-import.js	42	うまログ	C	維持	旧形式の取込・旧入力のテスト	入力仕様	raw.match(/【(?:UMTR|うまログ)登録データ】[\s\S]*?【登録データ終
+ai-text-import.js	43	うまログ	C	維持	旧形式の取込・旧入力のテスト	入力仕様	w.replace(/【(?:UMTR|うまログ)登録データ】[\s\S]*?【登録データ終
+ai-text-import.js	46	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/'){parseAiBatch(raw);
+app.js	112	UMALOG	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	 if(window.__UMALOG_ENTRY_CLASSIC__===tru
+app.js	308	UMALOG	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	京',number:(window.__UMALOG_ENTRY_CLASSIC__===tru
+app.js	311	UMALOG	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	st classic=window.__UMALOG_ENTRY_CLASSIC__===tru
+app.js	644	UMALOG	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	 if(window.__UMALOG_ENTRY_CLASSIC__===tru
+app.js	998	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	Storage.removeItem('umalog-title-seen');else ses
+app.js	998	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	ionStorage.setItem('umalog-title-seen','1');}cat
+assets/umalog-app-icon-512.png	path	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	assets/umalog-app-icon-512.png
+assets/umalog-title-logo.png	path	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	assets/umalog-title-logo.png
+calendar-view.js	13	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	t name=(c.format==='umalog-calendar-diff'?'UMTR-
+calendar-view.js	95	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	=>download({format:'umalog-calendar-diff',versio
+calendar.js	2	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	st CALENDAR_FORMAT='umalog-calendar';
+db.js	8	umalog	B	維持	既存IndexedDBの名称・診断用識別子	なし	const DB='umalog',VERSION=1,STORE='sta
+docs/V4_1_QUALITY_PLAN.md	1	うまログ	D	維持	改称説明・過去の開発履歴	文書	# うまログ v4.1.0 品質安定化・作業台帳
+index.html	1	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	"con"" href=""./assets/umalog-app-icon-512.png""><li"
+index.html	1	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	"png"" href=""./assets/umalog-app-icon-512.png""><li"
+index.html	1	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	"logo"" src=""./assets/umalog-title-logo.png"" alt="""
+index.html	1	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	"><img src=""./assets/umalog-title-logo.png"" alt="""
+index.html	6	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	 const flag='umalog-startup-recovery-atte
+index.html	23	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	{if(key.startsWith('umalog-'))await caches.delet
+ios/App/UmalogApp.swift	path	Umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	ios/App/UmalogApp.swift
+ios/App/UmalogApp.swift	4	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	struct UmalogApp: App {
+ios/App/UmalogApp.swift	14	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	"anyan0126.github.io/umalog/#calendar"")!)"
+ios/README.md	7	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	文書	す。ZIPを展開し、Macで `ios/Umalog.xcodeproj` を開いたら、下の手順
+ios/README.md	17	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	文書	   open Umalog.xcodeproj
+ios/README.md	20	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	文書	eにApple Accountを追加し、UmalogとRaceWidgetの両ターゲットの「Si
+ios/README.md	20	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	文書	例：アプリ com.example.myumalog、拡張 com.example.myumal
+ios/README.md	20	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	文書	og、拡張 com.example.myumalog.RaceWidget）に変更します。
+ios/README.md	21	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	文書	を有効にします。Xcodeのスキームは「Umalog」、実行先は接続したiPhoneを選び、▶で
+ios/Widget/CalendarView.swift	9	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	"anyan0126.github.io/umalog/#calendar"")!"
+ios/Widget/MonthIntent.swift	8	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	"  static let key = ""umalog.displayMonth"""
+ios/Widget/MonthIntent.swift	30	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	"dTimelines(ofKind: ""UmalogRaceCalendar"")"
+ios/Widget/RaceWidget.swift	7	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	"onfiguration(kind: ""UmalogRaceCalendar"", provide"
+ios/Widget/ScheduleProvider.swift	17	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/widget/graded-races.j
+ios/Widget/ScheduleProvider.swift	19	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	"ndingPathComponent(""umalog-native-schedule.json"""
+ios/project.yml	1	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	name: Umalog
+ios/project.yml	3	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	1024 1024 ../assets/umalog-app-icon-512.png --ou
+ios/project.yml	14	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	  Umalog:
+ios/project.yml	20	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	NDLE_IDENTIFIER: jp.umalog.racing
+ios/project.yml	39	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	NDLE_IDENTIFIER: jp.umalog.racing.RaceWidget
+ios/project.yml	43	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	  UmalogTests:
+ios/project.yml	53	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	      - target: Umalog
+ios/project.yml	57	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	NDLE_IDENTIFIER: jp.umalog.racing.tests
+ios/project.yml	59	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	  Umalog:
+ios/project.yml	62	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	        Umalog: all
+ios/project.yml	65	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	        - UmalogTests
+navigation.js	37	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	ionStorage.getItem('umalog-title-seen')==='1';}c
+package.json	2	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	"  ""name"": ""umalog-mvp"","
+publish/AI-IMPORT.md	10	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/AI-IMPORT.md の形式に従い、画
+publish/AI-IMPORT.md	16	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/#ai-import?text=` に、下
+publish/ai-text-import.js	9	うまログ	C	維持	旧形式の取込・旧入力のテスト	入力仕様	();check(/^【(?:UMTR|うまログ)登録データ】/.test(s)&&s.en
+publish/ai-text-import.js	10	うまログ	C	維持	旧形式の取込・旧入力のテスト	入力仕様	((s.match(/【(?:UMTR|うまログ)登録データ】/g)||[]).length
+publish/ai-text-import.js	42	うまログ	C	維持	旧形式の取込・旧入力のテスト	入力仕様	raw.match(/【(?:UMTR|うまログ)登録データ】[\s\S]*?【登録データ終
+publish/ai-text-import.js	43	うまログ	C	維持	旧形式の取込・旧入力のテスト	入力仕様	w.replace(/【(?:UMTR|うまログ)登録データ】[\s\S]*?【登録データ終
+publish/ai-text-import.js	46	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/'){parseAiBatch(raw);
+publish/app.js	112	UMALOG	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	 if(window.__UMALOG_ENTRY_CLASSIC__===tru
+publish/app.js	308	UMALOG	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	京',number:(window.__UMALOG_ENTRY_CLASSIC__===tru
+publish/app.js	311	UMALOG	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	st classic=window.__UMALOG_ENTRY_CLASSIC__===tru
+publish/app.js	644	UMALOG	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	 if(window.__UMALOG_ENTRY_CLASSIC__===tru
+publish/app.js	998	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	Storage.removeItem('umalog-title-seen');else ses
+publish/app.js	998	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	ionStorage.setItem('umalog-title-seen','1');}cat
+publish/calendar-view.js	13	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	t name=(c.format==='umalog-calendar-diff'?'UMTR-
+publish/calendar-view.js	95	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	=>download({format:'umalog-calendar-diff',versio
+publish/calendar.js	2	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	st CALENDAR_FORMAT='umalog-calendar';
+publish/db.js	8	umalog	B	維持	既存IndexedDBの名称・診断用識別子	なし	const DB='umalog',VERSION=1,STORE='sta
+publish/index.html	1	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	"touch-icon"" href=""./umalog-app-icon-512.png""><li"
+publish/index.html	1	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	"""image/png"" href=""./umalog-app-icon-512.png""><li"
+publish/index.html	1	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	"launch-logo"" src=""./umalog-title-logo.png"" alt="""
+publish/index.html	1	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	"TR ホーム""><img src=""./umalog-title-logo.png"" alt="""
+publish/index.html	6	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	 const flag='umalog-startup-recovery-atte
+publish/index.html	23	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	{if(key.startsWith('umalog-'))await caches.delet
+publish/navigation.js	37	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	ionStorage.getItem('umalog-title-seen')==='1';}c
+publish/recovery.html	7	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	{if(key.startsWith('umalog-'))await caches.delet
+publish/rescue.html	7	umalog	B	維持	既存IndexedDBの名称・診断用識別子	なし	req=indexedDB.open('umalog');
+publish/rescue.html	8	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	w Error('この保存領域には既存のumalogデータベースがありません（新規作成は中止しま
+publish/rescue.html	15	umalog	B	維持	既存IndexedDBの名称・診断用識別子	なし	tringify({database:'umalog',hasMain:data!==null,
+publish/style.css	1174	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	:root{--umalog-control-min-height:44
+publish/style.css	1174	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	l-min-height:44px;--umalog-card-gap:12px}
+publish/style.css	1176	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	on{min-height:var(--umalog-control-min-height)}}
+publish/sw.js	3	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	const PREFIX='umalog-'+self.registration.s
+publish/sw.js	5	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	est.webmanifest','./umalog-title-logo.png','./um
+publish/sw.js	5	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	-title-logo.png','./umalog-app-icon-512.png','./
+publish/umalog-app-icon-512.png	path	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	publish/umalog-app-icon-512.png
+publish/umalog-title-logo.png	path	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	publish/umalog-title-logo.png
+publish/widget/UMTR-Month.zip!widget.tsx	46	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/widget/graded-races.j
+publish/widget/UMTR-Month.zip!app_intents.tsx	5	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	"  name: ""UmalogSetMonth"","
+publish/widget/UMTR-Month.zip!calendar.js	1	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	t const monthKey = 'umalog.month.v1'
+publish/widget/UMTR-Month.zip!calendar.js	2	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	t const cacheKey = 'umalog.feed.v1'
+publish/widget/UMTR.js	3	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/';
+publish/widget/UMTR.js	51	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	libraryDirectory(),'umalog-graded-v1-'+i+'.json'
+publish/widget/Umalog-Month.zip	path	Umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	publish/widget/Umalog-Month.zip
+publish/widget/Umalog-Month.zip!widget.tsx	46	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/widget/graded-races.j
+publish/widget/Umalog-Month.zip!app_intents.tsx	5	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	"  name: ""UmalogSetMonth"","
+publish/widget/Umalog-Month.zip!calendar.js	1	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	t const monthKey = 'umalog.month.v1'
+publish/widget/Umalog-Month.zip!calendar.js	2	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	t const cacheKey = 'umalog.feed.v1'
+publish/widget/Umalog.js	path	Umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	publish/widget/Umalog.js
+publish/widget/Umalog.js	3	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/';
+publish/widget/Umalog.js	51	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	libraryDirectory(),'umalog-graded-v1-'+i+'.json'
+publish/widget/month-control.html	6	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	yan0126.github.io%2Fumalog%2Fwidget%2FUMTR-Month
+publish/widget/month-control.html	9	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/widget/UMTR-Month.zip
+recovery.html	7	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	{if(key.startsWith('umalog-'))await caches.delet
+rescue.html	7	umalog	B	維持	既存IndexedDBの名称・診断用識別子	なし	req=indexedDB.open('umalog');
+rescue.html	8	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	w Error('この保存領域には既存のumalogデータベースがありません（新規作成は中止しま
+rescue.html	15	umalog	B	維持	既存IndexedDBの名称・診断用識別子	なし	tringify({database:'umalog',hasMain:data!==null,
+style.css	1174	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	:root{--umalog-control-min-height:44
+style.css	1174	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	l-min-height:44px;--umalog-card-gap:12px}
+style.css	1176	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	on{min-height:var(--umalog-control-min-height)}}
+sw.js	3	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	const PREFIX='umalog-'+self.registration.s
+sw.js	5	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	manifest','./assets/umalog-title-logo.png','./as
+sw.js	5	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	logo.png','./assets/umalog-app-icon-512.png','./
+tests/ai-text-import.test.js	4	うまログ	C	維持	旧形式の取込・旧入力のテスト	入力仕様	const base=`【うまログ登録データ】
+tests/browser.cjs	7	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	tp://127.0.0.1:8000/umalog/';
+tests/browser.cjs	10	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	]));if(f.endsWith('/umalog'))f+='/index.html';tr
+tests/browser.cjs	15	UMALOG	B	維持	既存動作を検証するテスト・CIの識別子	なし	cript(()=>{window.__UMALOG_ENTRY_CLASSIC__=true;
+tests/browser.cjs	18	UMALOG	B	維持	既存動作を検証するテスト・CIの識別子	なし	cript(()=>{window.__UMALOG_ENTRY_CLASSIC__=true;
+tests/browser.cjs	104	umalog	B	維持	既存IndexedDBの名称・診断用識別子	なし	t r=indexedDB.open('umalog',1);r.onsuccess=()=>{
+tests/browser.cjs	108	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	EENSHOT_PATH||'/tmp/umalog-home.png',fullPage:tr
+tests/browser.cjs	109	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	eenshot({path:'/tmp/umalog-style.png',fullPage:t
+tests/browser.cjs	111	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	.RESULT_PATH||'/tmp/umalog-browser-results.json'
+tests/dev10.cjs	13	UMALOG	B	維持	既存動作を検証するテスト・CIの識別子	なし	cript(()=>{window.__UMALOG_ENTRY_CLASSIC__=true;
+tests/dev11.cjs	13	UMALOG	B	維持	既存動作を検証するテスト・CIの識別子	なし	cript(()=>{window.__UMALOG_ENTRY_CLASSIC__=true;
+tests/dev14.cjs	14	UMALOG	B	維持	既存動作を検証するテスト・CIの識別子	なし	cript(()=>{window.__UMALOG_ENTRY_CLASSIC__=true;
+tests/dev3.cjs	6	UMALOG	B	維持	既存動作を検証するテスト・CIの識別子	なし	cript(()=>{window.__UMALOG_ENTRY_CLASSIC__=true;
+tests/dev3.cjs	15	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	eenshot({path:'/tmp/umalog-dev3-home'+(prefix===
+tests/dev9.cjs	6	UMALOG	B	維持	既存動作を検証するテスト・CIの識別子	なし	cript(()=>{window.__UMALOG_ENTRY_CLASSIC__=true;
+tests/features.cjs	5	UMALOG	B	維持	既存動作を検証するテスト・CIの識別子	なし	cript(()=>{window.__UMALOG_ENTRY_CLASSIC__=true;
+tests/features.cjs	8	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	st fixture={format:'umalog-calendar',version:1,m
+tests/features.cjs	16	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	in(),large={format:'umalog-calendar',version:1,m
+tests/features.cjs	21	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	writeFileSync('/tmp/umalog-features'+(process.en
+tests/fixtures/ai-kyoto-20261024.txt	1	うまログ	C	維持	旧形式の取込・旧入力のテスト	入力仕様	【うまログ登録データ】
+tests/ledger-ui.cjs	14	UMALOG	B	維持	既存動作を検証するテスト・CIの識別子	なし	cript(()=>{window.__UMALOG_ENTRY_CLASSIC__=true;
+tests/published-dependencies.test.js	21	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	ttps://example.test/umalog/'},addEventListener:(
+tests/quality-performance.cjs	15	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	ionStorage.setItem('umalog-title-seen','1');},fi
+tests/quality-performance.cjs	35	umalog	B	維持	既存動作を検証するテスト・CIの識別子	なし	v.OUTPUT_DIR||'/tmp/umalog-quality-performance';
+tests/ui-v12.cjs	5	UMALOG	B	維持	既存動作を検証するテスト・CIの識別子	なし	cript(()=>{window.__UMALOG_ENTRY_CLASSIC__=true;
+tests/update.cjs	10	UMALOG	B	維持	既存動作を検証するテスト・CIの識別子	なし	cript(()=>{window.__UMALOG_ENTRY_CLASSIC__=true;
+tests/widget.test.js	9	Umalog	C	維持	既存動作を検証するテスト・CIの識別子	URL・開発者向け	code = read('widget/Umalog.js');
+tools/check_publish.py	19	Umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	es() == (directory/'Umalog.js').read_bytes()
+tools/check_publish.py	20	Umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	('UMTR-Month.zip', 'Umalog-Month.zip'):
+tools/prepare_publish.py	20	Umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	('UMTR-Month.zip', 'Umalog-Month.zip'):
+tools/publish_manifest.py	3	Umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	t/UMTR.js', 'widget/Umalog.js', 'widget/graded-r
+widget/UMTR-Month.zip!widget.tsx	46	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/widget/graded-races.j
+widget/UMTR-Month.zip!app_intents.tsx	5	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	"  name: ""UmalogSetMonth"","
+widget/UMTR-Month.zip!calendar.js	1	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	t const monthKey = 'umalog.month.v1'
+widget/UMTR-Month.zip!calendar.js	2	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	t const cacheKey = 'umalog.feed.v1'
+widget/UMTR.js	3	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/';
+widget/UMTR.js	51	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	libraryDirectory(),'umalog-graded-v1-'+i+'.json'
+widget/Umalog-Month.zip	path	Umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	widget/Umalog-Month.zip
+widget/Umalog-Month.zip!widget.tsx	46	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/widget/graded-races.j
+widget/Umalog-Month.zip!app_intents.tsx	5	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	"  name: ""UmalogSetMonth"","
+widget/Umalog-Month.zip!calendar.js	1	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	t const monthKey = 'umalog.month.v1'
+widget/Umalog-Month.zip!calendar.js	2	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	t const cacheKey = 'umalog.feed.v1'
+widget/Umalog.js	path	Umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	widget/Umalog.js
+widget/Umalog.js	3	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/';
+widget/Umalog.js	51	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	libraryDirectory(),'umalog-graded-v1-'+i+'.json'
+widget/month-control.html	6	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	yan0126.github.io%2Fumalog%2Fwidget%2FUMTR-Month
+widget/month-control.html	9	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/widget/UMTR-Month.zip
+widget/scripting/app_intents.tsx	5	Umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	"  name: ""UmalogSetMonth"","
+widget/scripting/calendar.js	1	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	t const monthKey = 'umalog.month.v1'
+widget/scripting/calendar.js	2	umalog	B	維持	既存の内部識別子・設定・開発用ターゲット	なし	t const cacheKey = 'umalog.feed.v1'
+widget/scripting/widget.tsx	46	umalog	C	維持	既存URL・パスや配布ファイルへの参照	URL・開発者向け	anyan0126.github.io/umalog/widget/graded-races.j

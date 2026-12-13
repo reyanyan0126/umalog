@@ -171,7 +171,7 @@ function largeCalendar(today,state,now) {
   fill(0,0,360,360,'#19271F');
   label(Number(today.slice(5,7))+'月',14,9,46,17,paper,true);
   label(today.slice(0,4)+'年',60,14,62,11,muted);
-  label('うまログ(仮)',279,14,72,10,accent,false);
+  label('UMTR',279,14,72,10,accent,false);
   for (const cell of cells) {
     const {x,y,w,h,events,day,date,col,week}=cell;
     if (!week) {
@@ -224,7 +224,7 @@ function render(size,state,now) {
     w.backgroundImage=largeCalendar(today,state,now);
     return w;
   }
-  text(w,'うまログ   '+Number(today.slice(0,4))+'年'+Number(today.slice(5,7))+'月',size==='small'?11:13,accent,true);
+  text(w,'UMTR   '+Number(today.slice(0,4))+'年'+Number(today.slice(5,7))+'月',size==='small'?11:13,accent,true);
   w.addSpacer(4);
   const body = w.addStack();
   if (size!=='small') { calendar(body,today,races); body.addSpacer(9); }
