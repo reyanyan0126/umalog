@@ -27,5 +27,5 @@ test('v1.3.2 バックアップ確認は新しい帳簿保存で失効し、書�
  assert.equal(backupFreshness(confirmed,null,Date.parse(confirmed)).kind,'unknown');
  assert.equal(backupFreshness(confirmed,saved,Date.parse(confirmed)+31*86400000).kind,'aged');
  assert.equal(backupFreshness(confirmed,saved,Date.parse(confirmed)-86400000).days,0);
- assert.equal(backupFileName(new Date('2026-10-18T08:05:10.123Z')),'umalog-backup-2026-10-18_17-05-10.123.json');
+ assert.equal(backupFileName(new Date('2026-10-18T08:05:10.123Z')),'UMTR-backup-2026-10-18_17-05-10.123.json');
 });

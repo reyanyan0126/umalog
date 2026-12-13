@@ -7,7 +7,7 @@ const totals=d=>{const x=cashFinance(d);return `購入 ${x.recordedPurchase.toLo
 export async function exportBackup(data){
  const json=JSON.stringify(validateData(data),null,2),name=backupFileName(),file=new File([json],name,{type:'application/json'});
  if(navigator.canShare?.({files:[file]})){
-  try{await navigator.share({files:[file],title:'うまログ バックアップ'});return;}catch(e){if(e.name==='AbortError')return;}
+  try{await navigator.share({files:[file],title:'UMTR バックアップ'});return;}catch(e){if(e.name==='AbortError')return;}
  }
  const url=URL.createObjectURL(file),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),60000);
 }

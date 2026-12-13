@@ -13,3 +13,11 @@ for name in PUBLISH_FILES:
 for asset in (root/'assets').iterdir():
     if asset.is_file():shutil.copyfile(asset,out/asset.name)
 print(f'{len(list(out.iterdir()))} deployment files ready in {out}')
+
+from build_scripting_widget import build
+build(root/'widget/UMTR-Month.zip')
+for directory in (root/'widget', out/'widget'):
+    for name in ('UMTR-Month.zip', 'Umalog-Month.zip'):
+        target = directory/name
+        if target != root/'widget/UMTR-Month.zip':
+            shutil.copyfile(root/'widget/UMTR-Month.zip', target)

@@ -1,4 +1,4 @@
-name: Umalog Full Quality Gate
+name: UMTR Full Quality Gate
 on:
   push:
     paths:

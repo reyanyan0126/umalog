@@ -74,5 +74,5 @@ export function backupFreshness(confirmedAt,lastSavedAt,nowMs=Date.now()){
 /* Timestamped Japan-local filename prevents routine same-day backup overwrites. */
 export function backupFileName(now=new Date()){
  const iso=new Date(now.getTime()+9*3600000).toISOString();
- return 'umalog-backup-'+iso.slice(0,10)+'_'+iso.slice(11,23).replace(/:/g,'-')+'.json';
+ return 'UMTR-backup-'+iso.slice(0,10)+'_'+iso.slice(11,23).replace(/:/g,'-')+'.json';
 }

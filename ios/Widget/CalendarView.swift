@@ -61,7 +61,7 @@ struct CalendarWidgetView: View {
             arrow(-1)
             arrow(1)
             Spacer(minLength: 0)
-            Text("うまログ(仮)").font(.caption2).foregroundStyle(secondaryInk)
+            Text("UMTR").font(.caption2).foregroundStyle(secondaryInk)
         }
         .buttonStyle(.plain)
         .accessibilityElement(children: .contain)
@@ -169,7 +169,7 @@ struct CalendarWidgetView: View {
     private var small: some View {
         let active = entry.races.filter { $0.date >= entry.today && !["cancelled","changed","result"].contains($0.status) }
         return VStack(alignment: .leading, spacing: 5) {
-            Text("うまログ(仮)").font(.caption2).foregroundStyle(secondaryInk)
+            Text("UMTR").font(.caption2).foregroundStyle(secondaryInk)
             if let next = active.first {
                 Text(String(next.date.suffix(5)).replacingOccurrences(of: "-", with: "/")).font(.headline)
                 RaceLine(race: next, size: 13)

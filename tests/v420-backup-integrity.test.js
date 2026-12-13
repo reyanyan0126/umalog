@@ -43,5 +43,5 @@ test('backup freshness detects an export older than the last ledger save',()=>{
  assert.equal(backupFreshness(null,'2026-10-26T10:00:00Z').kind,'missing');
 });
 test('backup filenames include Japan-local date and time',()=>{
- assert.equal(backupFileName(new Date('2026-10-25T15:01:02.123Z')),'umalog-backup-2026-10-26_00-01-02.123.json');
+ assert.equal(backupFileName(new Date('2026-10-25T15:01:02.123Z')),'UMTR-backup-2026-10-26_00-01-02.123.json');
 });

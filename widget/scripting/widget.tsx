@@ -28,7 +28,7 @@ function Header({month,width}:{month:string,width:number}) {
   const date=month.slice(0,4)+"年"+Number(month.slice(5))+"月"
   return <ZStack alignment="leading" frame={{width,height:28}}>
     <SVG code={headerArt(month,width)} resizable renderingMode="original"
-      frame={{width,height:28}} accessibilityLabel={date+"　うまログ(仮)"}/>
+      frame={{width,height:28}} accessibilityLabel={date+"　UMTR"}/>
     <HStack spacing={3} frame={{width,height:28,alignment:"leading"}}>
       <Button intent={SetMonth({target:"today"})} buttonStyle="plain" accessibilityLabel={date+"、今月に戻る"}>
         <Rectangle fill="#FFFFFF" opacity={0.001} frame={{width:102,height:28}}/>
@@ -70,7 +70,7 @@ async function main() {
     <VStack alignment="leading" spacing={layout.sectionGap}
       frame={{width:layout.contentWidth,height:layout.contentHeight,alignment:"topLeading"}}>
     {small ? <VStack alignment="leading" spacing={4}>
-      <Text foregroundStyle={muted} font={font(11)}>うまログ(仮)</Text>
+      <Text foregroundStyle={muted} font={font(11)}>UMTR</Text>
       <Text foregroundStyle="#FFFFFF" font={font(14)}>{next[0]?.date.slice(5)??"次の重賞は未登録"}</Text>
       {next[0] ? <RaceLine race={next[0]} size={12}/> : null}
       {next.length && next.filter(r=>r.date===next[0].date).length>1 ? <Text foregroundStyle={muted} font={font(9)}>同日ほか{next.filter(r=>r.date===next[0].date).length-1}件</Text>:null}

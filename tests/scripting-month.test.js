@@ -35,7 +35,7 @@ from build_scripting_widget import build
 buf=io.BytesIO();build(buf)
 with zipfile.ZipFile(buf) as z:
  assert set(z.namelist())=={'script.json','index.tsx','widget.tsx','app_intents.tsx','calendar.js','header.js','graded-races.json'}
- assert json.loads(z.read('script.json'))['name']=='うまログ月送り'
+ assert json.loads(z.read('script.json'))['name']=='UMTR 月送り'
  assert z.read('graded-races.json')==Path('widget/graded-races.json').read_bytes()
 `])
 })
@@ -55,8 +55,8 @@ test('header artwork includes one outlined glyph for each character in both labe
  for(const width of [272,309,344]) for(const year of [1900,2026,2199]) for(let month=1;month<=12;month++){
   const iso=year+'-'+String(month).padStart(2,'0'), title=year+'年'+month+'月'
   const svg=headerArt(iso,width)
-  assert.ok(svg.includes('<title>'+title+'　うまログ(仮)</title>'))
-  assert.equal((svg.match(/<path /g)||[]).length,title.length+'うまログ(仮)'.length)
+  assert.ok(svg.includes('<title>'+title+'　UMTR</title>'))
+  assert.equal((svg.match(/<path /g)||[]).length,title.length+'UMTR'.length)
   assert.doesNotMatch(svg,/NaN|undefined|<text|…/)
  }
 })
