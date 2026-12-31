@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-08T12:40:15.607Z",
+  "generatedAt": "2026-12-31T22:38:08.047Z",
   "timezone": "Asia/Tokyo",
   "races": [
     {
@@ -1690,10 +1690,10 @@
       "grade": "GIII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-01-04-中山-中山金杯",
@@ -1702,10 +1702,22 @@
       "grade": "GIII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
+    },
+    {
+      "id": "jra-2027-01-11-中山-フェアリーステークス",
+      "date": "2027-01-10",
+      "name": "フェアリーステークス",
+      "grade": "GIII",
+      "venue": "中山",
+      "status": "planned",
+      "approval": "approved",
+      "gradeStatus": "confirmed",
+      "proposedGrade": null,
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-01-11-京都-シンザン記念",
@@ -1714,22 +1726,10 @@
       "grade": "GIII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
-    },
-    {
-      "id": "jra-2027-01-11-中山-フェアリーステークス",
-      "date": "2027-01-11",
-      "name": "フェアリーステークス",
-      "grade": "GIII",
-      "venue": "中山",
-      "status": "planned",
-      "approval": "pending",
-      "gradeStatus": "confirmed",
-      "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-01-17-京都-日経新春杯",
@@ -1738,10 +1738,10 @@
       "grade": "GII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-01-17-中山-京成杯",
@@ -1750,10 +1750,10 @@
       "grade": "GIII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-01-23-小倉-小倉牝馬ステークス",
@@ -1762,10 +1762,10 @@
       "grade": "GIII",
       "venue": "小倉",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-01-24-京都-プロキオンステークス",
@@ -1774,10 +1774,10 @@
       "grade": "GII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-01-24-中山-アメリカジョッキークラブカップ",
@@ -1786,10 +1786,10 @@
       "grade": "GII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-01-31-京都-シルクロードステークス",
@@ -1798,10 +1798,10 @@
       "grade": "GIII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-01-31-東京-根岸ステークス",
@@ -1810,10 +1810,10 @@
       "grade": "GIII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "pending",
       "proposedGrade": "GII",
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-07-京都-きさらぎ賞",
@@ -1822,10 +1822,10 @@
       "grade": "GIII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-07-東京-東京新聞杯",
@@ -1834,10 +1834,10 @@
       "grade": "GIII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-13-小倉-小倉ジャンプステークス",
@@ -1846,10 +1846,10 @@
       "grade": "JGIII",
       "venue": "小倉",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-13-東京-クイーンカップ",
@@ -1858,10 +1858,10 @@
       "grade": "GIII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-14-京都-京都記念",
@@ -1870,10 +1870,10 @@
       "grade": "GII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-14-東京-共同通信杯",
@@ -1882,10 +1882,10 @@
       "grade": "GIII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-20-阪神-阪急杯",
@@ -1894,10 +1894,10 @@
       "grade": "GIII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-20-東京-ダイヤモンドステークス",
@@ -1906,10 +1906,10 @@
       "grade": "GIII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-21-小倉-小倉大賞典",
@@ -1918,10 +1918,10 @@
       "grade": "GIII",
       "venue": "小倉",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-21-東京-フェブラリーステークス",
@@ -1930,10 +1930,10 @@
       "grade": "GI",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-27-中山-オーシャンステークス",
@@ -1942,10 +1942,10 @@
       "grade": "GIII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "pending",
       "proposedGrade": "GII",
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-28-阪神-チューリップ賞",
@@ -1954,10 +1954,10 @@
       "grade": "GII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-02-28-中山-中山記念",
@@ -1966,22 +1966,22 @@
       "grade": "GII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-03-07-阪神-フィリーズレビュー",
-      "date": "2027-03-07",
+      "date": "2027-03-06",
       "name": "フィリーズレビュー",
       "grade": "GII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-03-07-中山-弥生賞ディープインパクト記念",
@@ -1990,10 +1990,22 @@
       "grade": "GII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
+    },
+    {
+      "id": "jra-2027-03-13-中山-中山牝馬ステークス",
+      "date": "2027-03-08",
+      "name": "中山牝馬ステークス",
+      "grade": "GIII",
+      "venue": "中山",
+      "status": "planned",
+      "approval": "approved",
+      "gradeStatus": "confirmed",
+      "proposedGrade": null,
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-03-13-阪神-阪神スプリングジャンプ",
@@ -2002,22 +2014,10 @@
       "grade": "JGII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
-    },
-    {
-      "id": "jra-2027-03-13-中山-中山牝馬ステークス",
-      "date": "2027-03-13",
-      "name": "中山牝馬ステークス",
-      "grade": "GIII",
-      "venue": "中山",
-      "status": "planned",
-      "approval": "pending",
-      "gradeStatus": "confirmed",
-      "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-03-14-中京-金鯱賞",
@@ -2026,10 +2026,10 @@
       "grade": "GII",
       "venue": "中京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-03-14-中山-スプリングステークス",
@@ -2038,10 +2038,10 @@
       "grade": "GII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-03-20-中京-ファルコンステークス",
@@ -2050,22 +2050,10 @@
       "grade": "GIII",
       "venue": "中京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
-    },
-    {
-      "id": "jra-2027-03-20-中山-フラワーカップ",
-      "date": "2027-03-20",
-      "name": "フラワーカップ",
-      "grade": "GIII",
-      "venue": "中山",
-      "status": "planned",
-      "approval": "pending",
-      "gradeStatus": "confirmed",
-      "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-03-21-阪神-阪神大賞典",
@@ -2074,10 +2062,22 @@
       "grade": "GII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
+    },
+    {
+      "id": "jra-2027-03-20-中山-フラワーカップ",
+      "date": "2027-03-21",
+      "name": "フラワーカップ",
+      "grade": "GIII",
+      "venue": "中山",
+      "status": "planned",
+      "approval": "approved",
+      "gradeStatus": "confirmed",
+      "proposedGrade": null,
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-03-22-中京-愛知杯",
@@ -2086,10 +2086,10 @@
       "grade": "GIII",
       "venue": "中京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-03-27-阪神-毎日杯",
@@ -2098,10 +2098,10 @@
       "grade": "GIII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-03-27-中山-日経賞",
@@ -2110,10 +2110,10 @@
       "grade": "GII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-03-28-中京-高松宮記念",
@@ -2122,10 +2122,10 @@
       "grade": "GI",
       "venue": "中京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-03-28-中山-マーチステークス",
@@ -2134,10 +2134,10 @@
       "grade": "GIII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-03-阪神-チャーチルダウンズカップ",
@@ -2146,10 +2146,10 @@
       "grade": "GIII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-03-中山-ダービー卿チャレンジトロフィー",
@@ -2158,10 +2158,10 @@
       "grade": "GIII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-04-阪神-大阪杯",
@@ -2170,10 +2170,10 @@
       "grade": "GI",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-10-阪神-阪神牝馬ステークス",
@@ -2182,10 +2182,10 @@
       "grade": "GII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-10-中山-ニュージーランドトロフィー",
@@ -2194,10 +2194,10 @@
       "grade": "GII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-11-阪神-桜花賞",
@@ -2206,10 +2206,10 @@
       "grade": "GI",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-17-阪神-アンタレスステークス",
@@ -2218,10 +2218,10 @@
       "grade": "GIII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-17-中山-中山グランドジャンプ",
@@ -2230,10 +2230,10 @@
       "grade": "JGI",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-18-中山-皐月賞",
@@ -2242,10 +2242,10 @@
       "grade": "GI",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-18-福島-福島牝馬ステークス",
@@ -2254,10 +2254,10 @@
       "grade": "GIII",
       "venue": "福島",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-24-東京-青葉賞",
@@ -2266,22 +2266,22 @@
       "grade": "GII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-25-京都-マイラーズカップ",
       "date": "2027-04-25",
       "name": "マイラーズカップ",
       "grade": "GII",
-      "venue": "京都",
+      "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-04-25-東京-フローラステークス",
@@ -2290,10 +2290,10 @@
       "grade": "GII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-01-京都-ユニコーンステークス",
@@ -2302,10 +2302,10 @@
       "grade": "GIII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-01-東京-京王杯スプリングカップ",
@@ -2314,10 +2314,10 @@
       "grade": "GII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-02-京都-天皇賞（春）",
@@ -2326,10 +2326,10 @@
       "grade": "GI",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-08-京都-京都新聞杯",
@@ -2338,10 +2338,10 @@
       "grade": "GII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-08-東京-エプソムカップ",
@@ -2350,10 +2350,10 @@
       "grade": "GIII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-09-東京-NHKマイルカップ",
@@ -2362,10 +2362,10 @@
       "grade": "GI",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-15-京都-京都ジャンプステークス",
@@ -2374,10 +2374,10 @@
       "grade": "JGIII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-15-新潟-新潟大賞典",
@@ -2386,10 +2386,10 @@
       "grade": "GIII",
       "venue": "新潟",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-16-東京-ヴィクトリアマイル",
@@ -2398,10 +2398,10 @@
       "grade": "GI",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-22-京都-平安ステークス",
@@ -2410,10 +2410,10 @@
       "grade": "GIII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-23-東京-オークス",
@@ -2422,10 +2422,10 @@
       "grade": "GI",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-29-京都-葵ステークス",
@@ -2434,10 +2434,10 @@
       "grade": "GIII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-30-東京-日本ダービー",
@@ -2446,10 +2446,10 @@
       "grade": "GI",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-05-30-東京-目黒記念",
@@ -2458,10 +2458,10 @@
       "grade": "GII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-06-05-函館-函館スプリントステークス",
@@ -2470,10 +2470,10 @@
       "grade": "GIII",
       "venue": "函館",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-06-06-東京-安田記念",
@@ -2482,10 +2482,10 @@
       "grade": "GI",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-06-12-東京-東京ジャンプステークス",
@@ -2494,10 +2494,10 @@
       "grade": "JGIII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-06-13-阪神-宝塚記念",
@@ -2506,10 +2506,10 @@
       "grade": "GI",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-06-20-阪神-しらさぎステークス",
@@ -2518,10 +2518,10 @@
       "grade": "GIII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-06-20-東京-府中牝馬ステークス",
@@ -2530,10 +2530,10 @@
       "grade": "GIII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-06-27-函館-函館記念",
@@ -2542,10 +2542,10 @@
       "grade": "GIII",
       "venue": "函館",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-06-27-福島-ラジオNIKKEI賞",
@@ -2554,10 +2554,10 @@
       "grade": "GIII",
       "venue": "福島",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-07-03-福島-福島ジャンプステークス",
@@ -2566,10 +2566,10 @@
       "grade": "JGIII",
       "venue": "福島",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-07-04-小倉-北九州記念",
@@ -2578,10 +2578,10 @@
       "grade": "GIII",
       "venue": "小倉",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-07-11-福島-七夕賞",
@@ -2590,10 +2590,10 @@
       "grade": "GIII",
       "venue": "福島",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-07-18-札幌-クイーンステークス",
@@ -2602,10 +2602,10 @@
       "grade": "GIII",
       "venue": "札幌",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-07-18-小倉-小倉記念",
@@ -2614,10 +2614,10 @@
       "grade": "GIII",
       "venue": "小倉",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-07-25-新潟-関屋記念",
@@ -2626,10 +2626,10 @@
       "grade": "GIII",
       "venue": "新潟",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-07-25-中京-東海ステークス",
@@ -2638,22 +2638,10 @@
       "grade": "GIII",
       "venue": "中京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
-    },
-    {
-      "id": "jra-2027-08-01-札幌-エルムステークス",
-      "date": "2027-08-01",
-      "name": "エルムステークス",
-      "grade": "GIII",
-      "venue": "札幌",
-      "status": "planned",
-      "approval": "pending",
-      "gradeStatus": "confirmed",
-      "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-08-01-新潟-アイビスサマーダッシュ",
@@ -2662,10 +2650,22 @@
       "grade": "GIII",
       "venue": "新潟",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
+    },
+    {
+      "id": "jra-2027-08-01-札幌-エルムステークス",
+      "date": "2027-08-01",
+      "name": "エルムステークス",
+      "grade": "GIII",
+      "venue": "函館",
+      "status": "planned",
+      "approval": "approved",
+      "gradeStatus": "confirmed",
+      "proposedGrade": null,
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-08-07-函館-函館2歳ステークス",
@@ -2674,10 +2674,10 @@
       "grade": "GIII",
       "venue": "函館",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-08-08-新潟-レパードステークス",
@@ -2686,10 +2686,10 @@
       "grade": "GIII",
       "venue": "新潟",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-08-08-中京-CBC賞",
@@ -2698,10 +2698,10 @@
       "grade": "GIII",
       "venue": "中京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-08-15-札幌-札幌記念",
@@ -2710,10 +2710,10 @@
       "grade": "GII",
       "venue": "札幌",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-08-15-中京-中京記念",
@@ -2722,10 +2722,10 @@
       "grade": "GIII",
       "venue": "中京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-08-22-札幌-キーンランドカップ",
@@ -2734,10 +2734,10 @@
       "grade": "GIII",
       "venue": "札幌",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "pending",
       "proposedGrade": "GII",
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-08-22-新潟-新潟2歳ステークス",
@@ -2746,10 +2746,10 @@
       "grade": "GIII",
       "venue": "新潟",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-08-29-新潟-新潟記念",
@@ -2758,10 +2758,10 @@
       "grade": "GIII",
       "venue": "新潟",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-08-29-中京-中京2歳ステークス",
@@ -2770,10 +2770,10 @@
       "grade": "GIII",
       "venue": "中京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-09-04-札幌-札幌2歳ステークス",
@@ -2782,22 +2782,46 @@
       "grade": "GIII",
       "venue": "札幌",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-09-05-中山-京成杯オータムハンデキャップ",
-      "date": "2027-09-05",
+      "date": "2027-09-04",
       "name": "京成杯オータムハンデキャップ",
       "grade": "GIII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
+    },
+    {
+      "id": "jra-2027-09-05-阪神-セントウルステークス",
+      "date": "2027-09-05",
+      "name": "セントウルステークス",
+      "grade": "GII",
+      "venue": "阪神",
+      "status": "planned",
+      "approval": "approved",
+      "gradeStatus": "confirmed",
+      "proposedGrade": null,
+      "updatedAt": "2026-12-31T22:37:53Z"
+    },
+    {
+      "id": "jra-2027-09-11-中山-紫苑ステークス",
+      "date": "2027-09-05",
+      "name": "紫苑ステークス",
+      "grade": "GII",
+      "venue": "中山",
+      "status": "planned",
+      "approval": "approved",
+      "gradeStatus": "confirmed",
+      "proposedGrade": null,
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-09-11-阪神-チャレンジカップ",
@@ -2806,22 +2830,10 @@
       "grade": "GIII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
-    },
-    {
-      "id": "jra-2027-09-11-中山-紫苑ステークス",
-      "date": "2027-09-11",
-      "name": "紫苑ステークス",
-      "grade": "GII",
-      "venue": "中山",
-      "status": "planned",
-      "approval": "pending",
-      "gradeStatus": "confirmed",
-      "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-09-12-阪神-ローズステークス",
@@ -2830,10 +2842,10 @@
       "grade": "GII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-09-12-中山-セントライト記念",
@@ -2842,10 +2854,10 @@
       "grade": "GII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-09-18-阪神-阪神ジャンプステークス",
@@ -2854,10 +2866,22 @@
       "grade": "JGIII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
+    },
+    {
+      "id": "jra-2027-09-20-中山-オールカマー",
+      "date": "2027-09-19",
+      "name": "オールカマー",
+      "grade": "GII",
+      "venue": "中山",
+      "status": "planned",
+      "approval": "approved",
+      "gradeStatus": "confirmed",
+      "proposedGrade": null,
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-09-20-阪神-神戸新聞杯",
@@ -2866,22 +2890,10 @@
       "grade": "GII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
-    },
-    {
-      "id": "jra-2027-09-20-中山-オールカマー",
-      "date": "2027-09-20",
-      "name": "オールカマー",
-      "grade": "GII",
-      "venue": "中山",
-      "status": "planned",
-      "approval": "pending",
-      "gradeStatus": "confirmed",
-      "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-09-25-阪神-シリウスステークス",
@@ -2890,10 +2902,10 @@
       "grade": "GIII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-09-26-中山-スプリンターズステークス",
@@ -2902,10 +2914,10 @@
       "grade": "GI",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-10-03-京都-京都大賞典",
@@ -2914,10 +2926,10 @@
       "grade": "GII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-10-03-東京-毎日王冠",
@@ -2926,10 +2938,10 @@
       "grade": "GII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-10-09-東京-サウジアラビアロイヤルカップ",
@@ -2938,22 +2950,34 @@
       "grade": "GIII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-10-10-東京-東京ハイジャンプ",
-      "date": "2027-10-10",
+      "date": "2027-10-09",
       "name": "東京ハイジャンプ",
       "grade": "JGII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
+    },
+    {
+      "id": "jra-2027-10-11-東京-アイルランドトロフィー",
+      "date": "2027-10-10",
+      "name": "アイルランドトロフィー",
+      "grade": "GII",
+      "venue": "東京",
+      "status": "planned",
+      "approval": "approved",
+      "gradeStatus": "confirmed",
+      "proposedGrade": null,
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-10-11-京都-スワンステークス",
@@ -2962,22 +2986,10 @@
       "grade": "GII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
-    },
-    {
-      "id": "jra-2027-10-11-東京-アイルランドトロフィー",
-      "date": "2027-10-11",
-      "name": "アイルランドトロフィー",
-      "grade": "GII",
-      "venue": "東京",
-      "status": "planned",
-      "approval": "pending",
-      "gradeStatus": "confirmed",
-      "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-10-16-東京-富士ステークス",
@@ -2986,10 +2998,10 @@
       "grade": "GII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-10-17-京都-秋華賞",
@@ -2998,10 +3010,10 @@
       "grade": "GI",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-10-23-東京-アルテミスステークス",
@@ -3010,10 +3022,10 @@
       "grade": "GIII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-10-24-京都-菊花賞",
@@ -3022,10 +3034,10 @@
       "grade": "GI",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-10-30-京都-ファンタジーステークス",
@@ -3034,10 +3046,10 @@
       "grade": "GIII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-10-31-東京-天皇賞（秋）",
@@ -3046,10 +3058,10 @@
       "grade": "GI",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-06-京都-京都ハイジャンプ",
@@ -3058,10 +3070,10 @@
       "grade": "JGII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-06-東京-京王杯2歳ステークス",
@@ -3070,10 +3082,10 @@
       "grade": "GII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-07-京都-みやこステークス",
@@ -3082,10 +3094,10 @@
       "grade": "GIII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "pending",
       "proposedGrade": "GII",
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-07-東京-アルゼンチン共和国杯",
@@ -3094,10 +3106,10 @@
       "grade": "GII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-13-京都-デイリー杯2歳ステークス",
@@ -3106,10 +3118,10 @@
       "grade": "GII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-13-東京-武蔵野ステークス",
@@ -3118,10 +3130,10 @@
       "grade": "GIII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "pending",
       "proposedGrade": "GII",
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-14-京都-エリザベス女王杯",
@@ -3130,10 +3142,10 @@
       "grade": "GI",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-20-東京-東京スポーツ杯2歳ステークス",
@@ -3142,10 +3154,10 @@
       "grade": "GII",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-20-福島-福島記念",
@@ -3154,10 +3166,10 @@
       "grade": "GIII",
       "venue": "福島",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-21-京都-マイルチャンピオンシップ",
@@ -3166,10 +3178,10 @@
       "grade": "GI",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-27-京都-京都2歳ステークス",
@@ -3178,10 +3190,10 @@
       "grade": "GIII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-28-京都-京阪杯",
@@ -3190,10 +3202,10 @@
       "grade": "GIII",
       "venue": "京都",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-11-28-東京-ジャパンカップ",
@@ -3202,10 +3214,10 @@
       "grade": "GI",
       "venue": "東京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-12-04-阪神-鳴尾記念",
@@ -3214,10 +3226,10 @@
       "grade": "GIII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-12-04-中山-ステイヤーズステークス",
@@ -3226,10 +3238,10 @@
       "grade": "GII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-12-05-中京-チャンピオンズカップ",
@@ -3238,10 +3250,10 @@
       "grade": "GI",
       "venue": "中京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-12-11-中京-中日新聞杯",
@@ -3250,10 +3262,10 @@
       "grade": "GIII",
       "venue": "中京",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-12-12-阪神-阪神ジュベナイルフィリーズ",
@@ -3262,10 +3274,10 @@
       "grade": "GI",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-12-12-中山-カペラステークス",
@@ -3274,10 +3286,10 @@
       "grade": "GIII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-12-18-中山-ターコイズステークス",
@@ -3286,10 +3298,10 @@
       "grade": "GIII",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-12-19-阪神-朝日杯フューチュリティステークス",
@@ -3298,10 +3310,10 @@
       "grade": "GI",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-12-25-阪神-阪神カップ",
@@ -3310,10 +3322,10 @@
       "grade": "GII",
       "venue": "阪神",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-12-25-中山-中山大障害",
@@ -3322,10 +3334,10 @@
       "grade": "JGI",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-12-26-中山-有馬記念",
@@ -3334,10 +3346,10 @@
       "grade": "GI",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     },
     {
       "id": "jra-2027-12-28-中山-ホープフルステークス",
@@ -3346,10 +3358,10 @@
       "grade": "GI",
       "venue": "中山",
       "status": "planned",
-      "approval": "pending",
+      "approval": "approved",
       "gradeStatus": "confirmed",
       "proposedGrade": null,
-      "updatedAt": "2026-10-16T23:13:51Z"
+      "updatedAt": "2026-12-31T22:37:53Z"
     }
   ]
 }
