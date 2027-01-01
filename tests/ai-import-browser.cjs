@@ -19,11 +19,13 @@ const pw=require(process.env.PLAYWRIGHT_PATH||'playwright');
  const saved=await read();assert.equal(saved.lines.length,10);assert.equal(saved.lines.reduce((n,l)=>n+l.stake,0),1500);assert.equal(saved.lines.reduce((n,l)=>n+l.payout,0),2160);
  for(const route of ['home','analysis','history']){await page.evaluate(r=>location.hash=r,route);await page.waitForTimeout(150);assert.equal(await page.locator('#app > .error').count(),0);assert.match(await page.locator('#app').innerText(),/660/);
   if(route==='home'){
-   const year=page.locator('#homeYearInput'), summary=page.locator('#homeSummary');
-   for(const value of ['2027','2026']){
-    await year.fill(value);
-    await year.dispatchEvent('change');
-    assert.equal((await summary.innerText()).includes('660'),value==='2026');
+   const period=page.locator('#homeSummaryPeriod'), profit=page.locator('#homeSummary .home-profit');
+   for(const [time,amount] of [['2027-01-01T00:01:00+09:00',0],['2026-10-24T18:00:00+09:00',660]]){
+    await page.clock.setFixedTime(new Date(time));
+    await period.click();
+    await period.click();
+    assert.equal(await page.locator('#homeSummaryTitle').innerText(),'年間の収支');
+    assert.equal(Number((await profit.innerText()).replace(/[^0-9]/g,'')),amount);
    }
   }
  }
