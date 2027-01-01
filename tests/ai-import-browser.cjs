@@ -7,6 +7,8 @@ const pw=require(process.env.PLAYWRIGHT_PATH||'playwright');
  browser=await pw[process.env.BROWSER||'chromium'].launch({headless:true});
  const ctx=await browser.newContext({viewport:{width:440,height:956},isMobile:true,hasTouch:true});const page=await ctx.newPage();page.setDefaultTimeout(15000);const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
  const base=process.env.TEST_URL||`http://127.0.0.1:${server.address().port}/${process.env.PUBLISH?'publish/':''}`;
+ // Match the fixture's reporting period regardless of the CI runner's date.
+ await page.clock.setFixedTime(new Date('2026-10-24T18:00:00+09:00'));
  const link=base+'#ai-import?text='+encodeURIComponent(raw);
  await page.goto(link);await page.locator('#aiImportReview:not([hidden])').waitFor();assert.equal(await page.locator('#launchScreen').isVisible(),false);assert.equal(await page.locator('#aiImportReview tbody tr').count(),10);assert.match(await page.locator('#aiImportReview').innerText(),/1,500/);assert.match(await page.locator('#aiImportReview').innerText(),/2,160/);assert.match(await page.locator('#aiImportReview').innerText(),/660/);
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
@@ -15,7 +17,18 @@ const pw=require(process.env.PLAYWRIGHT_PATH||'playwright');
  assert.equal((await read()).lines.length,0);
  await page.evaluate(()=>{document.querySelector('#aiImportSave').click();document.querySelector('#aiImportSave').click();});await page.waitForFunction(()=>location.hash==='#history');
  const saved=await read();assert.equal(saved.lines.length,10);assert.equal(saved.lines.reduce((n,l)=>n+l.stake,0),1500);assert.equal(saved.lines.reduce((n,l)=>n+l.payout,0),2160);
- for(const route of ['home','analysis','history']){await page.evaluate(r=>location.hash=r,route);await page.waitForTimeout(150);assert.equal(await page.locator('#app > .error').count(),0);assert.match(await page.locator('#app').innerText(),/660/);}
+ for(const route of ['home','analysis','history']){await page.evaluate(r=>location.hash=r,route);await page.waitForTimeout(150);assert.equal(await page.locator('#app > .error').count(),0);assert.match(await page.locator('#app').innerText(),/660/);
+  if(route==='home'){
+   const period=page.locator('#homeSummaryPeriod'), profit=page.locator('#homeSummary .home-profit');
+   for(const [time,amount] of [['2027-01-01T00:01:00+09:00',0],['2026-10-24T18:00:00+09:00',660]]){
+    await page.clock.setFixedTime(new Date(time));
+    await period.click();
+    await period.click();
+    assert.equal(await page.locator('#homeSummaryTitle').innerText(),'年間の収支');
+    assert.equal(Number((await profit.innerText()).replace(/[^0-9]/g,'')),amount);
+   }
+  }
+ }
  await page.goto(link);await page.locator('#aiImportReview:not([hidden])').waitFor();await page.locator('#aiImportSave').click();assert.match(await page.locator('#aiImportError').innerText(),/登録済み/);assert.equal((await read()).lines.length,10);
  // Storage failure must leave every row unchanged and allow retry.
  await page.goto(base+'#ai-import?text='+encodeURIComponent(raw.replace('0001','0002')));await page.evaluate(async()=>{const db=await import('./db.js');const original=db.save;window.__beforeFailedImport=JSON.stringify(await db.load());window.__originalTransaction=IDBDatabase.prototype.transaction;IDBDatabase.prototype.transaction=function(...args){if(args[1]==='readwrite')throw Error('テスト保存失敗');return window.__originalTransaction.apply(this,args);};});
